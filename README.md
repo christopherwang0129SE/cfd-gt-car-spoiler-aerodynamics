@@ -52,7 +52,7 @@ turbulence model.
 ## Tools
 
 - **SimScale** — cloud-based CFD (meshing, solver, post-processing).
-- Course: **Computational Fluid Dynamics (Coursera)**.
+- Course: **Computational Fluid Mechanics: Airflow around a GT Spoiler (Coursera)**.
 
 ## Notes
 
