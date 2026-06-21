@@ -1,4 +1,4 @@
-# CFD — Airflow Around a GT Car Spoiler
+# Computational Air Mechanics — Airflow Around a GT Car Spoiler
 
 A computational fluid dynamics (CFD) case study simulating the airflow over the rear
 wing/spoiler of a GT race car, completed as part of a **Coursera CFD course**. The goal was
